@@ -122,8 +122,8 @@ def cv2_bleistift(input_img, pinsel):
     print(f'[/cv2_bleistift] pinsel      : {pinsel}')
 
     brush_size = 25
-    img = cv2.imread("dragon.png")
-
+    # img = cv2.imread("dragon.png")
+    img = cv2.imread(input_img)
     # Sharpening kernel
     kernel_sharpening = np.array([[-1,-1,-1], 
                                 [-1, 9,-1],
@@ -145,7 +145,7 @@ def cv2_bleistift(input_img, pinsel):
     print('Pencil Sketch effect Applied.')
 
     # Save output
-    cv2.imwrite("www.png", pencil_img)
+    cv2.imwrite("wasd.png", pencil_img)
     print("Saved pencil sketch to file.")
     return f'www.png'
 
