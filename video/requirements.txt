@@ -15,6 +15,7 @@ accelerate
 safetensors
 gitpython
 pynvml
+opencv-python
 opencv-contrib-python
 imageio
 imageio-ffmpeg
